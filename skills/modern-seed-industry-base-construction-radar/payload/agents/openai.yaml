@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "现代种业基地建设招投标商机雷达"
+display_name_en: "Modern Seed Industry Base Radar"
+short_description: "查种业基地田间工程、设施土建与EPC商机"
+description: "面向种业工程建设、设计与EPC总承包企业发现现代种业基地建设采购线索；覆盖制种大县与良种繁育基地田间工程、种子生产设施和加工车间土建、南繁科研育种基地、种业产业园、种质资源库与育种创新平台、基地信息化，含勘察设计施工监理与总承包；默认查全国近30个自然日第1页，排除种子实物采购与供种繁种、加工检验设备单采、非种业高标准农田与农机农资，分析默认近6个月有限样本。"
+default_prompt: "使用 $modern-seed-industry-base-construction-radar 查询现代种业基地建设商机，并保留建设内容与标段、业务形态、规模与投资口径、资质业绩要求及工期农时窗口的核验状态。"
+examples_zh:
+  - "查全国近30天现代种业基地建设项目，先看第1页。"
+  - "查甘肃、四川、海南制种大县和南繁科研育种基地建设、监理与EPC总承包线索。"
+  - "分析近6个月现代种业基地建设与种业产业园项目，说明工程内容、标段和预算口径。"
+examples_en:
+  - "Find nationwide modern seed industry base construction projects from the past 30 days, starting with page one."
+  - "Find seed production county and southern breeding base construction, supervision and EPC notices in Gansu, Sichuan and Hainan."
+  - "Analyze six months of modern seed base and seed industry park projects, stating work scope, lots and budget bases."
+interface:
+  display_name: "现代种业基地建设招投标商机雷达"
+  short_description: "查种业基地田间工程、设施土建与EPC商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $modern-seed-industry-base-construction-radar 查询现代种业基地建设商机。"
